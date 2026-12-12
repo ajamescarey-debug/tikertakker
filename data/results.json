@@ -5630,6 +5630,43 @@
       "bets_flagged": [],
       "bets_placed": 0,
       "note": "Day 265 \u2014 0 games scoped, 0 qualifying bets."
+    },
+    {
+      "date": "2026-12-12",
+      "us_game_date": "2026-12-12",
+      "day_number": 266,
+      "run_time_aest": "21:31",
+      "games_scoped": [
+        "MEM vs MIL"
+      ],
+      "scope_detail": [
+        {
+          "game": "MEM vs MIL",
+          "home": "MEM",
+          "away": "MIL",
+          "vegas_line": "MEM -9.0",
+          "model_spread": "MEM -2.2",
+          "edge": 6.8,
+          "win_prob": "42.7%",
+          "confidence": 14.6,
+          "qualifies": false,
+          "verdict": "NO BET",
+          "reason": "Confidence 14.6 outside 50-70",
+          "bet_side": null,
+          "books": {
+            "tab": {
+              "spread": -9.0,
+              "odds": 1.9
+            }
+          },
+          "best_book": "tab",
+          "best_odds": 1.9,
+          "proj_total": 228.1
+        }
+      ],
+      "bets_flagged": [],
+      "bets_placed": 0,
+      "note": "Day 266 \u2014 1 games scoped, 0 qualifying bets."
     }
   ],
   "bets": [],
