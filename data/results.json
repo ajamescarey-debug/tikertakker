@@ -5667,6 +5667,115 @@
       "bets_flagged": [],
       "bets_placed": 0,
       "note": "Day 266 \u2014 1 games scoped, 0 qualifying bets."
+    },
+    {
+      "date": "2026-12-13",
+      "us_game_date": "2026-12-13",
+      "day_number": 267,
+      "run_time_aest": "19:34",
+      "games_scoped": [
+        "BKN vs BOS",
+        "OKC vs TOR",
+        "IND vs DET",
+        "CHI vs HOU"
+      ],
+      "scope_detail": [
+        {
+          "game": "BKN vs BOS",
+          "home": "BKN",
+          "away": "BOS",
+          "vegas_line": "BKN +8.5",
+          "model_spread": "BKN -7.5",
+          "edge": 16.0,
+          "win_prob": "24.6%",
+          "confidence": 50.8,
+          "qualifies": false,
+          "verdict": "NO BET",
+          "reason": "Edge 16.0pts outside 3-7 range",
+          "bet_side": null,
+          "books": {
+            "tab": {
+              "spread": 8.5,
+              "odds": 1.9
+            }
+          },
+          "best_book": "tab",
+          "best_odds": 1.9,
+          "proj_total": 232.1
+        },
+        {
+          "game": "OKC vs TOR",
+          "home": "OKC",
+          "away": "TOR",
+          "vegas_line": "OKC -4.5",
+          "model_spread": "OKC +10.5",
+          "edge": 15.0,
+          "win_prob": "82.8%",
+          "confidence": 65.6,
+          "qualifies": false,
+          "verdict": "NO BET",
+          "reason": "Edge 15.0pts outside 3-7 range",
+          "bet_side": null,
+          "books": {
+            "tab": {
+              "spread": -4.5,
+              "odds": 1.85
+            }
+          },
+          "best_book": "tab",
+          "best_odds": 1.85,
+          "proj_total": 225.3
+        },
+        {
+          "game": "IND vs DET",
+          "home": "IND",
+          "away": "DET",
+          "vegas_line": "IND -1.5",
+          "model_spread": "IND -1.9",
+          "edge": 0.4,
+          "win_prob": "46.9%",
+          "confidence": 6.3,
+          "qualifies": false,
+          "verdict": "NO BET",
+          "reason": "Edge 0.4pts outside 3-7 range & Confidence 6.3 outside 50-70",
+          "bet_side": null,
+          "books": {
+            "tab": {
+              "spread": -1.5,
+              "odds": 1.9
+            }
+          },
+          "best_book": "tab",
+          "best_odds": 1.9,
+          "proj_total": 232.0
+        },
+        {
+          "game": "CHI vs HOU",
+          "home": "CHI",
+          "away": "HOU",
+          "vegas_line": "CHI +10.5",
+          "model_spread": "CHI -1.4",
+          "edge": 11.9,
+          "win_prob": "44.9%",
+          "confidence": 10.2,
+          "qualifies": false,
+          "verdict": "NO BET",
+          "reason": "Edge 11.9pts outside 3-7 range & Confidence 10.2 outside 50-70",
+          "bet_side": null,
+          "books": {
+            "tab": {
+              "spread": 10.5,
+              "odds": 1.9
+            }
+          },
+          "best_book": "tab",
+          "best_odds": 1.9,
+          "proj_total": 228.7
+        }
+      ],
+      "bets_flagged": [],
+      "bets_placed": 0,
+      "note": "Day 267 \u2014 4 games scoped, 0 qualifying bets."
     }
   ],
   "bets": [],
